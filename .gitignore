@@ -1,0 +1,13 @@
+dist/
+__pycache__/
+*.py[cod]
+node_modules/
+# 本地自建题库不纳入版本管理
+/local/
+*.zip
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
